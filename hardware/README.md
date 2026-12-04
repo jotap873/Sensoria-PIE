@@ -10,18 +10,18 @@ propuesto en el informe.
 
 ## Contenido
 
-| Carpeta / archivo | Qué es | Estado |
-|---|---|---|
-| `esquematico/esquema_conexion.drawio` | Esquema de conexión en **formato nativo** de draw.io (editable en app.diagrams.net) | ✅ |
-| `esquematico/esquema_conexion.pdf` | El mismo esquema exportado a PDF (vectorial) | ✅ |
-| `esquematico/esquema_conexion.png` | Imagen del esquema (Fig. 2 del informe) | ✅ |
-| `esquematico/conexiones.csv` | Tabla pin a pin, verificada contra el firmware | ✅ |
+| Carpeta / archivo | Qué es |
+|---|---|
+| `esquematico/esquema_conexion.drawio` | Esquema de conexión en **formato nativo** de draw.io (editable en app.diagrams.net) |
+| `esquematico/esquema_conexion.pdf` | El mismo esquema exportado a PDF (vectorial) |
+| `esquematico/esquema_conexion.png` | Imagen del esquema (Fig. 2 del informe) |
+| `esquematico/conexiones.csv` | Tabla pin a pin, verificada contra el firmware |
 | PCB | Diseño de PCB y archivos de fabricación (Gerber, drill) | **No aplica**: el prototipo se armó en protoboard (ver abajo) |
-| `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) | ✅ |
-| `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa | ⚠️ **Por agregar** |
-| `mecanica/` (formato neutro) | `.stl` y/o `.step` de cada pieza | ⚠️ **Por agregar** |
-| `planos_ensamblaje/plano_armado_protoboard.png` (y `.svg` editable) | Plano de armado del prototipo: dónde va cada cable en la protoboard, con colores por función | ✅ |
-| `mecanica/` (vistas con medidas) | Vistas del encapsulado conceptual con sus medidas | ⚠️ **Por agregar** |
+| `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) |
+| `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa |
+| `mecanica/` (formato neutro) | `.stl` y/o `.step` de cada pieza |
+| `planos_ensamblaje/plano_armado_protoboard.png` (y `.svg` editable) | Plano de armado del prototipo: dónde va cada cable en la protoboard, con colores por función |
+| `mecanica/` (vistas con medidas) | Vistas del encapsulado conceptual con sus medidas |
 
 ## Diagrama de bloques
 
