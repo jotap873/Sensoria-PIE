@@ -1,3 +1,3 @@
 participante_id,repeticion,posicion_sensor,led_brillo,tiempo_calibracion_s,calib_pares,calidad_senal_pct,resultado,rmssd_basal_ms,eda_basal_mv,observaciones
-P01,1,muneca_ventral,150,,,,lista|descartada,,,
-P01,1,dedo,150,,,,lista|descartada,,,
+P01,1,muneca_ventral,220,,,,lista|descartada,,,
+P01,1,dedo,220,,,,lista|descartada,,,

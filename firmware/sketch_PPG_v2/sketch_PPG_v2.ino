@@ -16,7 +16,7 @@ Preferences prefs;
 const bool DEBUG_IR   = false;   // true = Plotter con la señal IR
 const bool DEBUG_EDA  = false;   // true = Plotter con las curvas EDA
 const bool DEBUG_WIFI = false;   // true = imprime cada mensaje enviado
-const byte LED_BRILLO = 150;     // brillo del led del PPG: entre 0 y 255
+const byte LED_BRILLO = 220;     // brillo del led del PPG: entre 0 y 255 (150 daba poca calidad de senal en la muneca)
 
 // =====================================================================
 // ======================= NUCLEO_INICIO ===============================

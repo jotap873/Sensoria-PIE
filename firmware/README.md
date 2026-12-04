@@ -69,7 +69,7 @@ dependencias de hardware), lectura del sensor, calibración, EDA y WiFi.
 
 | Constante | Valor en este código | Para qué |
 |---|---|---|
-| `LED_BRILLO` | 150 | Brillo del LED del PPG (0–255). En la muñeca puede necesitar más (200–255) si la calidad de señal es baja. |
+| `LED_BRILLO` | 220 | Brillo del LED del PPG (0–255). Se subió de 150 a 220 porque en la muñeca la calidad de señal era baja (≈23 %). Si la señal se satura (IR cerca del máximo), bajarlo. |
 | `IR_CONTACTO_MIN` | 20000 | Umbral de IR para detectar que la pulsera está puesta. Ajustar entre el valor al aire y el valor con la pulsera puesta. |
 | `CALIB_PARES_NECESARIOS` | 120 | Pares de latidos válidos para calibrar (~2 min con buena señal). Con 60 calibra en ~1 min, con una base algo menos estable. |
 | `CALIB_PARES_MINIMOS` / `CALIB_TIEMPO_MAX_MS` | 50 / 6 min | Si en 6 min no junta los pares, calibra con lo que tenga (mínimo 50 y calidad ≥ 25 %); si no, descarta y reintenta. |
