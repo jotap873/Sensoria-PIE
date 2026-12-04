@@ -55,6 +55,13 @@ Ver [`esquematico/conexiones.csv`](esquematico/conexiones.csv). Resumen:
 > que diga el firmware (GPIO5) o cambiar `EDA_PIN` para que coincida con el cableado real.
 > En el ESP32-S3, los GPIO 1 a 10 son ADC1 y funcionan con el WiFi encendido.
 
+## Lectura de la EDA
+
+El CJMCU-6701 se usa sin modificar. Su salida (hasta 5 V) pasa por un divisor de voltaje
+10 kΩ / 15 kΩ, que la reduce al 60 % para no superar los 3,3 V del ADC del ESP32-S3. El
+firmware compensa el divisor multiplicando la lectura por **1,6667**
+(`EDA_DIVISOR = (10k + 15k) / 15k`), y se promedian 16 lecturas por muestra a 20 Hz.
+
 ## Prototipo construido vs. diseño propuesto
 
 | Aspecto | Prototipo construido (este repositorio) | Diseño propuesto en el informe |
@@ -69,8 +76,9 @@ Ver [`esquematico/conexiones.csv`](esquematico/conexiones.csv). Resumen:
 - **Ubicación:** cara ventral de la muñeca, para circunferencias pediátricas de 3 a 4 cm de diámetro.
 - **Masa objetivo:** 50 g. **Autonomía objetivo:** al menos 6 horas lectivas.
 - **EDA:** electrodos secos planos de acero inoxidable quirúrgico 316L, de 1,0 cm² o más
-  cada uno, separados 15 mm. La resistencia de retroalimentación del CJMCU-6701 se ajustó
-  para aumentar la ganancia ante variaciones menores a 0,1 µS.
+  cada uno, separados 15 mm. Como mejora futura se propone aumentar la ganancia del
+  CJMCU-6701 (ajustando su resistencia de retroalimentación) para detectar variaciones
+  menores a 0,1 µS; en el prototipo el módulo se usó sin modificar.
 - **Correa:** elástica de tensión homogénea. Encapsulado en TPU flexible o silicona de grado
   médico (hipoalergénico, ISO 10993-1/10). Sin velcro, plásticos rígidos ni textiles abrasivos.
 - **Sin pantalla, sin sonido ni vibración** en la pulsera: las alertas solo van al docente.

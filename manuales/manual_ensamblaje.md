@@ -4,8 +4,7 @@ Esquema y conexiones: `../hardware/README.md` y `../hardware/esquematico/conexio
 Materiales: planilla en `../BOM/`.
 
 > ⚠️ **Por completar por el equipo:** agregar fotos de cada paso en `../media/fotos/`
-> y enlazarlas aquí. Indicar también qué correa o carcasa comercial usaron y cómo
-> fijaron el sensor PPG a la muñeca.
+> y enlazarlas aquí. Indicar también cómo fijaron el sensor PPG a la muñeca (paso 7).
 
 ## ⚠️ Precauciones durante el armado
 
@@ -27,9 +26,7 @@ Fuente de poder de laboratorio de 5 V, multímetro, pelacables y computador con 
 
 ### 1. Preparar los módulos
 1. Si el ESP32-S3, el MAX30102 o el CJMCU-6701 vienen sin pines (headers), soldarlos.
-2. En el CJMCU-6701, ajustar la resistencia de retroalimentación para aumentar la ganancia,
-   como se describe en el informe (sensibilidad ante variaciones menores a 0,1 µS).
-   ⚠️ **Completar con el valor de resistencia usado.**
+2. El CJMCU-6701 se usa **tal como viene de fábrica**: no hay que modificar el módulo.
 3. Insertar el ESP32-S3 en la protoboard, de modo que quede **cruzando la ranura central**
    (cada fila de pines en un lado).
 
@@ -56,7 +53,11 @@ Usar cables suficientemente largos para llevar el sensor hasta la muñeca.
 3. Nodo A → **GPIO5** del ESP32-S3.
 4. Nodo A → resistencia de **15 kΩ** → riel de **GND**.
 
-El divisor reduce la salida de hasta 5 V a un máximo de 3 V, que el ADC del ESP32 puede leer.
+El divisor reduce la salida del módulo (hasta 5 V) al 60 % (como máximo 3 V), que el ADC del
+ESP32 puede leer sin dañarse. El firmware **deshace esa reducción** multiplicando la lectura por
+**1,6667** (= (10 kΩ + 15 kΩ) / 15 kΩ, constante `EDA_DIVISOR`), así que la EDA queda expresada en
+el voltaje original de salida del módulo, en mV. Si usan otras resistencias, actualicen
+`EDA_DIVISOR` en el firmware con (R1 + R2) / R2.
 ⚠️ El esquema del informe indica "p4"; el firmware usa **GPIO5**. Usen GPIO5, o cambien
 `EDA_PIN` en el firmware para que coincida con el cableado.
 
@@ -80,7 +81,7 @@ El divisor reduce la salida de hasta 5 V a un máximo de 3 V, que el ADC del ESP
 
 ### 7. Sujeción a la muñeca
 1. Fijar el sensor MAX30102 con la ventana óptica hacia la piel, en la cara interna de la
-   muñeca, usando la correa o carcasa comercial. ⚠️ **Completar cuál usaron y cómo.**
+   muñeca, usando la correa. ⚠️ **Completar cómo lo fijaron.**
 2. Tapar el sensor de la luz ambiental (la correa puede cubrirlo).
 3. Ajustar firme pero sin cortar la circulación: debe caber un dedo bajo la correa.
 
