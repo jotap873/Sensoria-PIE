@@ -55,7 +55,7 @@ el historial.
 | Software: interfaz | React · React Router · Vite | 19.3 · 7.18 · 8.4 |
 | Software: navegador | Chrome o Edge | Actual |
 | Modelado 3D | Blender | ⚠️ Completar versión |
-| Esquema eléctrico | ⚠️ Completar (programa usado para la Fig. 2) | ⚠️ |
+| Esquema eléctrico | draw.io (diagrams.net) | Web |
 | Procesamiento previo (opcional) | Python 3 en Spyder (`software/herramientas/enviar_a_app.py`, sin librerías externas) | 3.x |
 
 Sistema operativo probado: Windows 11 (app y firmware). La app también se probó en Linux.
