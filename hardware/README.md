@@ -16,7 +16,7 @@ propuesto en el informe.
 | `esquematico/esquema_conexion.pdf` | El mismo esquema exportado a PDF (vectorial) |
 | `esquematico/esquema_conexion.png` | Imagen del esquema (Fig. 2 del informe) |
 | `esquematico/conexiones.csv` | Tabla pin a pin, verificada contra el firmware |
-| PCB | Diseño de PCB y archivos de fabricación (Gerber, drill) | **No aplica**: el prototipo se armó en protoboard (ver abajo) |
+| PCB | **No aplica**: el prototipo se armó en protoboard, sin PCB ni archivos de fabricación (ver abajo) |
 | `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) |
 | `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa |
 | `mecanica/` (formato neutro) | `.stl` y/o `.step` de cada pieza |
