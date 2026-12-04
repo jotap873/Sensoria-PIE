@@ -1,10 +1,14 @@
 # Manual de ensamblaje: pulsera Sensoria PIE (prototipo en protoboard)
 
 Esquema y conexiones: `../hardware/README.md` y `../hardware/esquematico/conexiones.csv`.
+**Plano de armado en la protoboard:** [`../hardware/planos_ensamblaje/plano_armado_protoboard.png`](../hardware/planos_ensamblaje/plano_armado_protoboard.png)
+(seguirlo junto con los pasos 2 a 5).
+
+![Plano de armado en protoboard](../hardware/planos_ensamblaje/plano_armado_protoboard.png)
 Materiales: planilla en `../BOM/`.
 
-> ⚠️ **Por completar por el equipo:** agregar fotos de cada paso en `../media/fotos/`
-> y enlazarlas aquí.
+> ⚠️ **Por completar por el equipo:** agregar fotos de las conexiones y de cada paso en
+> `../media/fotos/` (ver `../media/README.md`).
 
 ## ⚠️ Precauciones durante el armado
 

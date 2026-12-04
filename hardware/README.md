@@ -20,7 +20,8 @@ propuesto en el informe.
 | `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) | ✅ |
 | `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa | ⚠️ **Por agregar** |
 | `mecanica/` (formato neutro) | `.stl` y/o `.step` de cada pieza | ⚠️ **Por agregar** |
-| `mecanica/planos_ensamblaje` | Planos o vistas explotadas con medidas | ⚠️ **Por agregar** |
+| `planos_ensamblaje/plano_armado_protoboard.png` (y `.svg` editable) | Plano de armado del prototipo: dónde va cada cable en la protoboard, con colores por función | ✅ |
+| `mecanica/` (vistas con medidas) | Vistas del encapsulado conceptual con sus medidas | ⚠️ **Por agregar** |
 
 ## Diagrama de bloques
 
