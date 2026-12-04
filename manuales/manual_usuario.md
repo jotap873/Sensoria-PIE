@@ -29,7 +29,7 @@ Para docentes y educadores diferenciales. Las imágenes están en `../media/capt
 - Revisar la piel bajo los electrodos al inicio y al final de cada uso. Si hay
   **enrojecimiento, picazón o molestia, retirar la pulsera** y no volver a usarla en esa
   persona hasta consultar.
-- Los electrodos **3M Red Dot 2228** son **desechables y de un solo uso**: usar un par nuevo en
+- Los electrodos **3M Red Dot 2228** son **desechables y de un solo uso**: usar tres nuevos en
   cada medición. No usarlos sobre piel lastimada ni en personas con alergia al adhesivo o al gel.
 - Ajustar firme pero sin apretar: debe caber un dedo bajo la correa.
 - Limpiar el sensor y la correa con un paño con alcohol isopropílico al 70 % entre usos.
@@ -64,8 +64,9 @@ La instalación inicial está en `../software/README.md`.
 
 1. Encender la fuente de poder de 5 V. La pulsera se conecta sola a la red WiFi, que debe
    ser la misma del computador.
-2. Pegar dos electrodos 3M Red Dot nuevos en la cara interna de la muñeca y conectarlos al
-   módulo de EDA. Ajustar la correa con el sensor PPG tocando la piel.
+2. Pegar tres electrodos 3M Red Dot nuevos en la cara interna de la muñeca y el antebrazo y
+   conectarles el cable de 3 broches del módulo de EDA. Ajustar la correa del reloj con el sensor
+   PPG tocando la piel.
 3. En la app, entrar a la ficha del estudiante → tarjeta **Pulsera** →
    **Conectar pulsera WiFi**.
 4. La pulsera aparece como "Pulsera en 192.168.x.x". Presionar **Asignar a [nombre]**.

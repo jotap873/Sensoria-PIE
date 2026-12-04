@@ -12,4 +12,4 @@ Resistencia R2 15 kOhm,terminal 1,ESP32-S3,GPIO5 (ADC1),Divisor de voltaje,R2 va
 Resistencia R2 15 kOhm,terminal 2,ESP32-S3,GND,Tierra,Divisor 10k/15k: reduce 5 V a 3 V para el ADC (EDA_DIVISOR = 1.6667)
 Fuente de poder 5 V,+5 V,ESP32-S3,5V,Alimentacion,Fuente de laboratorio; montaje en protoboard
 Fuente de poder 5 V,GND,ESP32-S3,GND,Tierra,
-CJMCU-6701 (EDA),Electrodos,Electrodos 3M Red Dot 2228,2 electrodos,Contacto con la piel,Cara ventral de la muneca (diseno final propuesto: electrodos secos 316L separados 15 mm)
+CJMCU-6701 (EDA),Jack de electrodos,Electrodos 3M Red Dot 2228,3 electrodos (cable de 3 broches: rojo amarillo verde),Contacto con la piel,Cara interna de la muneca y antebrazo (diseno final propuesto: electrodos secos 316L)

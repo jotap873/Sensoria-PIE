@@ -680,15 +680,20 @@
 <polyline points="1120,546 1065,546 1065,290 790,290 790,330 810,330" fill="none" stroke="#f9a825" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="1120" cy="546" r="5" fill="#f9a825"/>
 <circle cx="810" cy="330" r="5" fill="#f9a825"/>
-<polyline points="1360,510 1385,510 1385,605 1300,605 1300,620" fill="none" stroke="#6a1b9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="1360" cy="510" r="5" fill="#6a1b9a"/>
-<circle cx="1300" cy="620" r="5" fill="#6a1b9a"/>
-<polyline points="1360,540 1372,540 1372,595 1220,595 1220,620" fill="none" stroke="#6a1b9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="1360" cy="540" r="5" fill="#6a1b9a"/>
-<circle cx="1220" cy="620" r="5" fill="#6a1b9a"/>
+<rect x="1352" y="515" width="16" height="22" rx="3" fill="#cfd8dc" stroke="#37474f"/>
+<text x="1346" y="510" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#fff">jack</text>
+<polyline points="1368,520 1392,520 1392,605 1320,605 1320,620" fill="none" stroke="#e53935" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1368" cy="520" r="5" fill="#e53935"/>
+<circle cx="1320" cy="620" r="5" fill="#e53935"/>
+<polyline points="1368,526 1384,526 1384,597 1260,597 1260,620" fill="none" stroke="#fdd835" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1368" cy="526" r="5" fill="#fdd835"/>
+<circle cx="1260" cy="620" r="5" fill="#fdd835"/>
+<polyline points="1368,532 1376,532 1376,589 1200,589 1200,620" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1368" cy="532" r="5" fill="#2e7d32"/>
+<circle cx="1200" cy="620" r="5" fill="#2e7d32"/>
 <rect x="1160" y="620" width="200" height="70" rx="8" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5"/>
-<text x="1260" y="648" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#4a148c">2 electrodos 3M</text>
-<text x="1260" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4a148c">Red Dot 2228 (muñeca)</text>
+<text x="1260" y="648" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#4a148c">3 electrodos 3M Red Dot</text>
+<text x="1260" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4a148c">(cable de 3 broches, muñeca)</text>
 <text x="40" y="720" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#111">Colores de los cables</text>
 <line x1="40" y1="749" x2="80" y2="749" stroke="#d32f2f" stroke-width="5"/>
 <text x="92" y="754" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">+5 V</text>
@@ -704,8 +709,10 @@
 <text x="512" y="814" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">INT → GPIO3 (opcional, el firmware no la usa)</text>
 <line x1="40" y1="839" x2="80" y2="839" stroke="#f9a825" stroke-width="5"/>
 <text x="92" y="844" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">Señal EDA: OUT → R1 → nodo A → GPIO5</text>
-<line x1="460" y1="839" x2="500" y2="839" stroke="#6a1b9a" stroke-width="5"/>
-<text x="512" y="844" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">Cables a los electrodos</text>
+<line x1="460" y1="839" x2="472" y2="839" stroke="#e53935" stroke-width="5"/>
+<line x1="474" y1="839" x2="486" y2="839" stroke="#fdd835" stroke-width="5"/>
+<line x1="488" y1="839" x2="500" y2="839" stroke="#2e7d32" stroke-width="5"/>
+<text x="512" y="844" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">Cable de 3 broches (rojo, amarillo, verde) a los electrodos</text>
 <text x="900" y="720" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#111">Notas</text>
 <text x="900" y="754" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">• El MAX30102 va a 3V3, nunca a 5 V.</text>
 <text x="900" y="778" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#111">• R2 (15 kΩ) va del nodo A al riel de GND.</text>

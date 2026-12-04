@@ -29,13 +29,13 @@ el historial.
 
 | Carpeta | Contenido | Estado |
 |---|---|---|
-| [`hardware/`](hardware/) | Esquema de conexión (imagen), tabla de conexiones pin a pin, diagrama de bloques, prototipo vs. diseño propuesto y render del modelo 3D | ✅ Esquema y conexiones · **PCB: no aplica** (protoboard) · ⚠️ Faltan el esquema editable, el `.blend`, los STL/STEP y los planos del encapsulado conceptual |
+| [`hardware/`](hardware/) | Esquema de conexión (draw.io, PDF e imagen), tabla de conexiones pin a pin, plano de armado en protoboard, diagrama de bloques, prototipo vs. diseño propuesto y render del modelo 3D | ✅ Esquema, conexiones y plano de armado · **PCB: no aplica** (protoboard) · ⚠️ Faltan el `.blend`, los STL y las vistas con medidas del encapsulado conceptual |
 | [`firmware/`](firmware/) | Código del ESP32-S3 (`sketch_PPG_v2`): procesamiento PPG/EDA, calibración, semáforo y envío por WiFi. Instrucciones de compilación, carga y configuración | ✅ |
 | [`software/`](software/) | Aplicación web para el docente (Node.js + React) con sus dependencias, instrucciones de instalación y ejecución, simulador de pulsera y tests | ✅ |
 | [`BOM/`](BOM/) | Lista de materiales en planilla (`Excel PICB.xlsx`) | ✅ Completo (costo total del prototipo: $16.628 CLP) |
-| [`pruebas/`](pruebas/) | Protocolos de prueba (P1–P7), resultados de los tests del software, datos simulados de una sesión completa y planillas para las pruebas de hardware | ✅ P1–P2 · ⚠️ Faltan los resultados de P3–P7 (hardware) |
-| [`manuales/`](manuales/) | Manual de usuario y operación, y manual de ensamblaje, ambos con precauciones de seguridad | ✅ · ⚠️ El de ensamblaje necesita fotos y detalles del montaje mecánico |
-| [`media/`](media/) | Capturas de la app funcionando | ✅ Capturas · ⚠️ Faltan fotos y videos del prototipo |
+| [`pruebas/`](pruebas/) | Protocolos de prueba (P1–P6) con sus resultados, tests del software, datos simulados de una sesión completa y planillas | ✅ Todas las pruebas cumplidas |
+| [`manuales/`](manuales/) | Manual de usuario y operación, y manual de ensamblaje con plano y fotos, ambos con precauciones de seguridad | ✅ |
+| [`media/`](media/) | Capturas de la app funcionando y fotos del prototipo real | ✅ Capturas y fotos · ⚠️ Falta el video |
 
 > ⚠️ = el equipo debe completar ese material. Cada carpeta tiene un `README.md` que indica
 > qué agregar y dónde.
@@ -113,7 +113,7 @@ Ver el [manual de usuario](manuales/manual_usuario.md), que incluye las precauci
 ### Paso 6. Verificar
 - **Sin hardware:** `npm test` (21 tests) y `npm run simular -- --estres` (pulsera simulada
   con el mismo protocolo que el firmware).
-- **Con hardware:** seguir los protocolos P3–P7 de [`pruebas/README.md`](pruebas/README.md).
+- **Con hardware:** seguir los protocolos P3–P6 de [`pruebas/README.md`](pruebas/README.md).
 
 ---
 

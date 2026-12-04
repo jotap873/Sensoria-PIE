@@ -5,7 +5,7 @@ Pulsera con un ESP32-S3, un sensor PPG (MAX30102) y un módulo de actividad elec
 
 **Prototipo construido:** circuito armado en **protoboard** con cables de conexión,
 alimentado con una **fuente de poder de 5 V** de laboratorio. La EDA se mide con
-**electrodos 3M Red Dot 2228**, y el sensor PPG se fija a la muñeca con una **correa de reloj**. El modelo 3D de Blender es el **diseño conceptual** del encapsulado final
+**electrodos 3M Red Dot 2228**, y el sensor PPG va montado dentro de la **caja de un reloj** con su correa. El modelo 3D de Blender es el **diseño conceptual** del encapsulado final
 propuesto en el informe.
 
 ## Contenido
@@ -34,7 +34,7 @@ propuesto en el informe.
    │  (WiFi 2.4 GHz) │   3V3 ─────────────────────────►│  (3.3 V)     │  100 muestras/s
    │                 │                                 └──────────────┘
    │  GPIO5 (ADC1) ◄─┼── divisor 10k/15k ◄── OUT ┌──────────────┐
-   │                 │                            │  CJMCU-6701  │◄── 2 electrodos 3M 2228
+   │                 │                            │  CJMCU-6701  │◄── 3 electrodos 3M 2228
    └─────────────────┘                            │   (EDA, 5 V) │    (muñeca ventral)
             │ WiFi TCP → computador con la app    └──────────────┘
 ```
@@ -69,8 +69,8 @@ firmware compensa el divisor multiplicando la lectura por **1,6667**
 |---|---|---|
 | Circuito | Protoboard con cables de conexión | Electrónica integrada en el encapsulado |
 | Alimentación | Fuente de poder de laboratorio de 5 V | Batería LiPo recargable, autonomía de 6 h o más |
-| Electrodos EDA | 3M Red Dot 2228 (adhesivos, con gel, desechables) | Electrodos secos de acero inoxidable 316L, reutilizables |
-| Sujeción | Correa de reloj que sostiene el sensor PPG contra la muñeca | Encapsulado en TPU o silicona médica (modelo de Blender) |
+| Electrodos EDA | 3 electrodos 3M Red Dot 2228 (adhesivos, con gel, desechables), con un cable de 3 broches al jack del módulo | Electrodos secos de acero inoxidable 316L, reutilizables |
+| Sujeción | MAX30102 montado dentro de la caja de un reloj, con su correa (ver `../media/fotos/05_max30102_en_caja_de_reloj.jpeg`) | Encapsulado en TPU o silicona médica (modelo de Blender) |
 
 ## Especificaciones del diseño propuesto (del informe)
 
