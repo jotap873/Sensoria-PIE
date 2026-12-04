@@ -1,0 +1,4 @@
+participante_id,repeticion,fase,inicio_s,fin_s,eda_promedio_mv,scr_por_minuto,estado_pulsera,observaciones
+P01,1,reposo,0,120,,,,
+P01,1,estimulo,120,180,,,,
+P01,1,recuperacion,180,300,,,,

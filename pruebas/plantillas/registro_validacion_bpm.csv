@@ -1,0 +1,4 @@
+participante_id,repeticion,posicion_sensor,bpm_pulsera,bpm_referencia,metodo_referencia,error_absoluto,calidad_senal_pct,observaciones
+P01,1,muneca_ventral,,,oximetro_de_dedo,,,
+P01,2,muneca_ventral,,,oximetro_de_dedo,,,
+P01,3,muneca_ventral,,,oximetro_de_dedo,,,

@@ -1,0 +1,162 @@
+Resultados de los tests automáticos del software (npm test)
+Fecha: 2026-12-04 · Node.js v22.23.5 · npm 10.9.9 · Linux
+Comando: cd software && npm ci && npm test
+
+
+> sensoria-pie@0.1.0 test
+> npm test --workspaces
+
+
+> server@0.1.0 test
+> node --disable-warning=ExperimentalWarning --test test/*.test.js
+
+TAP version 13
+# Subtest: las contraseñas se guardan con hash y no en texto plano
+ok 1 - las contraseñas se guardan con hash y no en texto plano
+  ---
+  duration_ms: 180.741803
+  type: 'test'
+  ...
+# Subtest: el login se bloquea tras muchos intentos fallidos, pero no por ingresos correctos
+ok 2 - el login se bloquea tras muchos intentos fallidos, pero no por ingresos correctos
+  ---
+  duration_ms: 1262.274583
+  type: 'test'
+  ...
+# Subtest: login rechaza credenciales incorrectas
+ok 3 - login rechaza credenciales incorrectas
+  ---
+  duration_ms: 92.554972
+  type: 'test'
+  ...
+# Subtest: sesión persistente hasta cerrar sesión
+ok 4 - sesión persistente hasta cerrar sesión
+  ---
+  duration_ms: 55.9124
+  type: 'test'
+  ...
+# Subtest: salas y lista de clase con estado de semáforo
+ok 5 - salas y lista de clase con estado de semáforo
+  ---
+  duration_ms: 49.80206
+  type: 'test'
+  ...
+# Subtest: crear sala, agregar, editar y eliminar estudiante
+ok 6 - crear sala, agregar, editar y eliminar estudiante
+  ---
+  duration_ms: 60.383496
+  type: 'test'
+  ...
+# Subtest: un docente no puede ver salas ni estudiantes de otro docente
+ok 7 - un docente no puede ver salas ni estudiantes de otro docente
+  ---
+  duration_ms: 51.744088
+  type: 'test'
+  ...
+# Subtest: importar lecturas, graficarlas y calcular baseline desde un tramo
+ok 8 - importar lecturas, graficarlas y calcular baseline desde un tramo
+  ---
+  duration_ms: 138.052074
+  type: 'test'
+  ...
+# Subtest: pulsera WiFi: registrar, enviar mediciones con token y ver estado en vivo
+ok 9 - pulsera WiFi: registrar, enviar mediciones con token y ver estado en vivo
+  ---
+  duration_ms: 63.025928
+  type: 'test'
+  ...
+# Subtest: pulsera Bluetooth: el navegador del docente reenvía las mediciones
+ok 10 - pulsera Bluetooth: el navegador del docente reenvía las mediciones
+  ---
+  duration_ms: 97.049672
+  type: 'test'
+  ...
+# Subtest: migración: una base de datos antigua recibe la columna token_hash
+ok 11 - migración: una base de datos antigua recibe la columna token_hash
+  ---
+  duration_ms: 15.468799
+  type: 'test'
+  ...
+# Subtest: parseLine entiende el mensaje del ESP32
+ok 12 - parseLine entiende el mensaje del ESP32
+  ---
+  duration_ms: 148.602826
+  type: 'test'
+  ...
+# Subtest: pulsera del equipo: detectar, asignar, recibir datos, alertas y comandos
+ok 13 - pulsera del equipo: detectar, asignar, recibir datos, alertas y comandos
+  ---
+  duration_ms: 1025.812309
+  type: 'test'
+  ...
+# Subtest: mensajes incompletos o basura no rompen el receptor
+ok 14 - mensajes incompletos o basura no rompen el receptor
+  ---
+  duration_ms: 105.909952
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2450.846811
+
+> web@0.1.0 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: CSV con millis() del ESP32 y encabezado
+ok 1 - CSV con millis() del ESP32 y encabezado
+  ---
+  duration_ms: 4.532592
+  type: 'test'
+  ...
+# Subtest: Excel en español: punto y coma y coma decimal, encabezados con unidades
+ok 2 - Excel en español: punto y coma y coma decimal, encabezados con unidades
+  ---
+  duration_ms: 0.875256
+  type: 'test'
+  ...
+# Subtest: copia del Monitor Serie de Arduino: sin encabezado, con marcas de tiempo y mensajes
+ok 3 - copia del Monitor Serie de Arduino: sin encabezado, con marcas de tiempo y mensajes
+  ---
+  duration_ms: 0.584528
+  type: 'test'
+  ...
+# Subtest: solo hora del día y solo algunas señales
+ok 4 - solo hora del día y solo algunas señales
+  ---
+  duration_ms: 0.452062
+  type: 'test'
+  ...
+# Subtest: fecha Unix en segundos se detecta sola
+ok 5 - fecha Unix en segundos se detecta sola
+  ---
+  duration_ms: 0.244655
+  type: 'test'
+  ...
+# Subtest: errores comprensibles
+ok 6 - errores comprensibles
+  ---
+  duration_ms: 0.704546
+  type: 'test'
+  ...
+# Subtest: el archivo de ejemplo se lee completo
+ok 7 - el archivo de ejemplo se lee completo
+  ---
+  duration_ms: 6.67593
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 86.913262

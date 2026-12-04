@@ -1,0 +1,21 @@
+{
+  "name": "sensoria-pie",
+  "private": true,
+  "version": "0.1.0",
+  "description": "App de monitoreo de sobrecarga sensorial (EDA/PPG) para aulas PIE",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web \"npm run dev -w server\" \"npm run dev -w web\"",
+    "seed": "npm run seed --workspace server",
+    "test": "npm test --workspaces",
+    "build": "npm run build --workspace web",
+    "start": "npm start --workspace server",
+    "simular": "node server/scripts/simular-pulsera.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
