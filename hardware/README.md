@@ -5,8 +5,7 @@ Pulsera con un ESP32-S3, un sensor PPG (MAX30102) y un módulo de actividad elec
 
 **Prototipo construido:** circuito armado en **protoboard** con cables de conexión,
 alimentado con una **fuente de poder de 5 V** de laboratorio. La EDA se mide con
-**electrodos 3M Red Dot 2228** y el conjunto se fija a la muñeca con una correa o carcasa
-**comercial**. El modelo 3D de Blender es el **diseño conceptual** del encapsulado final
+**electrodos 3M Red Dot 2228**, y el sensor PPG se fija a la muñeca con una **correa de reloj**. El modelo 3D de Blender es el **diseño conceptual** del encapsulado final
 propuesto en el informe.
 
 ## Contenido
@@ -69,7 +68,7 @@ firmware compensa el divisor multiplicando la lectura por **1,6667**
 | Circuito | Protoboard con cables de conexión | Electrónica integrada en el encapsulado |
 | Alimentación | Fuente de poder de laboratorio de 5 V | Batería LiPo recargable, autonomía de 6 h o más |
 | Electrodos EDA | 3M Red Dot 2228 (adhesivos, con gel, desechables) | Electrodos secos de acero inoxidable 316L, reutilizables |
-| Sujeción | Correa o carcasa comercial | Encapsulado en TPU o silicona médica (modelo de Blender) |
+| Sujeción | Correa de reloj que sostiene el sensor PPG contra la muñeca | Encapsulado en TPU o silicona médica (modelo de Blender) |
 
 ## Especificaciones del diseño propuesto (del informe)
 
@@ -95,7 +94,7 @@ módulos en el encapsulado queda como trabajo futuro.
 
 ## Mecánica
 
-El prototipo funcional usa una correa o carcasa **comercial** (ver la planilla en `../BOM/`). El modelo
+El prototipo funcional sujeta el sensor PPG con una **correa de reloj** (ver la planilla en `../BOM/`). El modelo
 de Blender corresponde al **encapsulado conceptual** del producto final (Fig. 1 del informe):
 se incluye como diseño, no fue fabricado.
 

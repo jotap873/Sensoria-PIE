@@ -4,7 +4,7 @@ Esquema y conexiones: `../hardware/README.md` y `../hardware/esquematico/conexio
 Materiales: planilla en `../BOM/`.
 
 > ⚠️ **Por completar por el equipo:** agregar fotos de cada paso en `../media/fotos/`
-> y enlazarlas aquí. Indicar también cómo fijaron el sensor PPG a la muñeca (paso 7).
+> y enlazarlas aquí.
 
 ## ⚠️ Precauciones durante el armado
 
@@ -80,10 +80,16 @@ el voltaje original de salida del módulo, en mV. Si usan otras resistencias, ac
    **Conectar pulsera WiFi**.
 
 ### 7. Sujeción a la muñeca
-1. Fijar el sensor MAX30102 con la ventana óptica hacia la piel, en la cara interna de la
-   muñeca, usando la correa. ⚠️ **Completar cómo lo fijaron.**
-2. Tapar el sensor de la luz ambiental (la correa puede cubrirlo).
-3. Ajustar firme pero sin cortar la circulación: debe caber un dedo bajo la correa.
+1. Poner el sensor MAX30102 en la **cara interna de la muñeca**, con la ventana óptica (los LED)
+   **hacia la piel**.
+2. Sujetarlo con una **correa de reloj** pasada por encima del sensor, de modo que la correa lo
+   presione contra la piel y además lo tape de la luz ambiental.
+3. Ajustar la correa firme pero sin cortar la circulación: debe caber un dedo bajo la correa.
+   Si queda suelta, el sensor se mueve y baja la calidad de la señal; si queda muy apretada,
+   llega menos sangre a la piel y el pulso se ve más débil.
+4. Pasar los cables del sensor por fuera de la correa, sin tirar del sensor.
+5. Los electrodos 3M van pegados en la piel, cerca de la correa, en la misma cara interna de la
+   muñeca (paso 5).
 
 ### 8. Verificación final
 - Ningún cable suelto en la protoboard (tirar suavemente de cada uno).

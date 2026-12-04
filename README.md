@@ -7,7 +7,7 @@ Programa de Integración Escolar (PIE). Una aplicación web avisa al docente, de
 silenciosa y no estigmatizante, antes de que ocurra una crisis (meltdown o shutdown).
 
 **Prototipo construido:** circuito en protoboard, alimentado con una fuente de laboratorio de 5 V,
-con electrodos 3M Red Dot 2228 y una correa comercial. El encapsulado modelado en Blender y la
+con electrodos 3M Red Dot 2228 y el sensor de pulso sujeto con una correa de reloj. El encapsulado modelado en Blender y la
 versión con batería y electrodos secos de acero 316L son el diseño final propuesto en el informe.
 
 **Cómo funciona.** La pulsera (ESP32-S3) se calibra al inicio con una línea base individual

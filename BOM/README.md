@@ -15,7 +15,7 @@ fila **TOTAL**, calculada con fórmulas (subtotal = precio unitario × cantidad)
 | Protoboard | 1 | Material disponible | $0 | No aplica |
 | Cables de conexión (jumpers) | 1 | Material disponible | $0 | No aplica |
 | Fuente de poder 5 V (laboratorio) | 1 | Material disponible | $0 | No aplica |
-| Correa de sujeción | 1 | Material disponible | $0 | No aplica |
+| Correa de reloj | 1 | Material disponible | $0 | No aplica |
 | Cable USB de datos | 1 | Material disponible | $0 | No aplica |
 | **TOTAL** | | | **$16.628** | |
 
