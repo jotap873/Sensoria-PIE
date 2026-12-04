@@ -29,7 +29,7 @@ el historial.
 
 | Carpeta | Contenido | Estado |
 |---|---|---|
-| [`hardware/`](hardware/) | Esquema de conexión (draw.io, PDF e imagen), tabla de conexiones pin a pin, plano de armado en protoboard, diagrama de bloques, prototipo vs. diseño propuesto y render del modelo 3D | ✅ Esquema, conexiones y plano de armado · **PCB: no aplica** (protoboard) · ⚠️ Faltan el `.blend`, los STL y las vistas con medidas del encapsulado conceptual |
+| [`hardware/`](hardware/) | Esquema de conexión (draw.io, PDF e imagen), tabla de conexiones pin a pin, plano de armado en protoboard, diagrama de bloques, prototipo vs. diseño propuesto y render del modelo 3D | ✅ Esquema, conexiones, plano de armado, modelo 3D (`.blend` y STL) y vistas con medidas · **PCB: no aplica** (protoboard) |
 | [`firmware/`](firmware/) | Código del ESP32-S3 (`sketch_PPG_v2`): procesamiento PPG/EDA, calibración, semáforo y envío por WiFi. Instrucciones de compilación, carga y configuración | ✅ |
 | [`software/`](software/) | Aplicación web para el docente (Node.js + React) con sus dependencias, instrucciones de instalación y ejecución, simulador de pulsera y tests | ✅ |
 | [`BOM/`](BOM/) | Lista de materiales en planilla (`Excel PICB.xlsx`) | ✅ Completo (costo total del prototipo: $16.628 CLP) |

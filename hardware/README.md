@@ -18,10 +18,10 @@ propuesto en el informe.
 | `esquematico/conexiones.csv` | Tabla pin a pin, verificada contra el firmware |
 | PCB | **No aplica**: el prototipo se armó en protoboard, sin PCB ni archivos de fabricación (ver abajo) |
 | `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) |
-| `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa |
-| `mecanica/` (formato neutro) | `.stl` y/o `.step` de cada pieza |
+| `mecanica/Modelo_pulsera.blend` | Modelo 3D del encapsulado conceptual en **formato nativo** (Blender 5.2.5) |
+| `mecanica/stl/` | El modelo en **formato neutro STL**, en milímetros: `pulsera_completa.stl` y cada pieza por separado (`pieza_modulo_central`, `pieza_correa`, `pieza_hebilla_y_enganches`, `pieza_electrodos_eda`) |
 | `planos_ensamblaje/plano_armado_protoboard.png` (y `.svg` editable) | Plano de armado del prototipo: dónde va cada cable en la protoboard, con colores por función |
-| `mecanica/` (vistas con medidas) | Vistas del encapsulado conceptual con sus medidas |
+| `mecanica/vistas_con_medidas.png` (y `.svg`) | Vistas frontal, lateral y superior de la pulsera, y detalle del módulo central, con sus medidas en mm |
 
 ## Diagrama de bloques
 
@@ -100,12 +100,25 @@ El prototipo funcional sujeta el sensor PPG con una **correa de reloj** (ver la 
 de Blender corresponde al **encapsulado conceptual** del producto final (Fig. 1 del informe):
 se incluye como diseño, no fue fabricado.
 
-### Cómo exportar desde Blender
+### Medidas del modelo
 
-1. Abrir el `.blend` y seleccionar la pieza (encapsulado, tapa, correa).
-2. **Archivo → Exportar → STL (.stl)**, con "Solo selección" marcado. Guardar en `mecanica/stl/`.
-3. Para STEP: Blender no exporta STEP de forma nativa. Pueden exportar el STL y convertirlo
-   en FreeCAD (**Archivo → Importar**, luego **Pieza → Crear forma desde malla** y
-   **Exportar → STEP**). Si no pueden, el STL basta como formato neutro.
-4. Agregar en `mecanica/planos_ensamblaje/` vistas con medidas (en Blender: vista ortográfica
-   frontal, lateral y superior, con las medidas anotadas) y una vista explotada.
+El modelo está hecho en Blender con **1 unidad = 1 cm**. Los STL se exportaron en **milímetros**,
+que es la unidad que usan las impresoras 3D. Medidas principales:
+
+| Pieza | Medidas (mm) |
+|---|---|
+| Pulsera completa (cerrada) | 15,0 × 57,6 × 54,2 |
+| Módulo central | 15,0 × 20,0 × 5,5 (ancho × alto × espesor) |
+| Correa (aro) | 12,8 de ancho; ~54 de diámetro exterior |
+
+![Vistas con medidas](mecanica/vistas_con_medidas.png)
+
+### Cómo exportar desde Blender (si se modifica el modelo)
+
+1. Abrir `Modelo_pulsera.blend` y seleccionar las piezas visibles (las piezas ocultas `Corte_*` y
+   `Cubo*` son moldes de corte y no se exportan).
+2. **Archivo → Exportar → STL (.stl)**, con **"Selection Only"** marcado y **Scale = 10**
+   (convierte de cm a mm). Guardar en `mecanica/stl/`.
+3. Para STEP: Blender no exporta STEP de forma nativa. Se puede convertir el STL en FreeCAD
+   (**Archivo → Importar**, luego **Pieza → Crear forma desde malla** y **Exportar → STEP**).
+   El STL basta como formato neutro.
