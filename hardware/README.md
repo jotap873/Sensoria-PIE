@@ -12,9 +12,10 @@ propuesto en el informe.
 
 | Carpeta / archivo | Qué es | Estado |
 |---|---|---|
-| `esquematico/esquema_conexion.png` | Esquema de conexión (Fig. 2 del informe) | ✅ |
+| `esquematico/esquema_conexion.drawio` | Esquema de conexión en **formato nativo** de draw.io (editable en app.diagrams.net) | ✅ |
+| `esquematico/esquema_conexion.pdf` | El mismo esquema exportado a PDF (vectorial) | ✅ |
+| `esquematico/esquema_conexion.png` | Imagen del esquema (Fig. 2 del informe) | ✅ |
 | `esquematico/conexiones.csv` | Tabla pin a pin, verificada contra el firmware | ✅ |
-| `esquematico/esquema_conexion.drawio` | Archivo editable del esquema (formato nativo de draw.io) | ⚠️ **Por agregar** |
 | PCB | Diseño de PCB y archivos de fabricación (Gerber, drill) | **No aplica**: el prototipo se armó en protoboard (ver abajo) |
 | `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) | ✅ |
 | `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa | ⚠️ **Por agregar** |
