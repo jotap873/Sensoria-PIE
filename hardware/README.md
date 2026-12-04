@@ -50,10 +50,10 @@ Ver [`esquematico/conexiones.csv`](esquematico/conexiones.csv). Resumen:
 | CJMCU-6701 | VCC / GND | Fuente 5 V / GND común |
 | CJMCU-6701 | OUT | Divisor: OUT → 10 kΩ → **GPIO5** → 15 kΩ → GND |
 
-> **Verificar:** el esquema del informe muestra la salida de la EDA en "p4", pero el firmware
-> la lee en el **GPIO5** (`#define EDA_PIN 5`). Para replicar el prototipo, usar el pin
-> que diga el firmware (GPIO5) o cambiar `EDA_PIN` para que coincida con el cableado real.
-> En el ESP32-S3, los GPIO 1 a 10 son ADC1 y funcionan con el WiFi encendido.
+La salida de la EDA va al **GPIO5** (`#define EDA_PIN 5` en el firmware). En el ESP32-S3,
+los GPIO 1 a 10 son del ADC1 y se pueden leer con el WiFi encendido.
+> Nota: la Fig. 2 del informe muestra este pin como "p4"; el pin correcto es el **5**, y así
+> quedó corregido en el esquema de esta carpeta.
 
 ## Lectura de la EDA
 

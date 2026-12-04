@@ -58,8 +58,8 @@ ESP32 puede leer sin dañarse. El firmware **deshace esa reducción** multiplica
 **1,6667** (= (10 kΩ + 15 kΩ) / 15 kΩ, constante `EDA_DIVISOR`), así que la EDA queda expresada en
 el voltaje original de salida del módulo, en mV. Si usan otras resistencias, actualicen
 `EDA_DIVISOR` en el firmware con (R1 + R2) / R2.
-⚠️ El esquema del informe indica "p4"; el firmware usa **GPIO5**. Usen GPIO5, o cambien
-`EDA_PIN` en el firmware para que coincida con el cableado.
+La EDA va al **GPIO5**, que es el pin que lee el firmware (`EDA_PIN 5`). Si la conectan a otro
+pin, cambien `EDA_PIN` en el firmware.
 
 ### 5. Electrodos
 1. Conectar los dos cables de electrodos a la entrada de electrodos del CJMCU-6701.
