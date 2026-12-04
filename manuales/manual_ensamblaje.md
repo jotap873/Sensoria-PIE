@@ -1,7 +1,7 @@
 # Manual de ensamblaje: pulsera Sensoria PIE (prototipo en protoboard)
 
 Esquema y conexiones: `../hardware/README.md` y `../hardware/esquematico/conexiones.csv`.
-Materiales: `../BOM/bom.csv`.
+Materiales: planilla en `../BOM/`.
 
 > ⚠️ **Por completar por el equipo:** agregar fotos de cada paso en `../media/fotos/`
 > y enlazarlas aquí. Indicar también qué correa o carcasa comercial usaron y cómo

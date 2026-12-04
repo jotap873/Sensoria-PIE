@@ -32,7 +32,7 @@ el historial.
 | [`hardware/`](hardware/) | Esquema de conexión (imagen), tabla de conexiones pin a pin, diagrama de bloques, prototipo vs. diseño propuesto y render del modelo 3D | ✅ Esquema y conexiones · **PCB: no aplica** (protoboard) · ⚠️ Faltan el esquema editable, el `.blend`, los STL/STEP y los planos del encapsulado conceptual |
 | [`firmware/`](firmware/) | Código del ESP32-S3 (`sketch_PPG_v2`): procesamiento PPG/EDA, calibración, semáforo y envío por WiFi. Instrucciones de compilación, carga y configuración | ✅ |
 | [`software/`](software/) | Aplicación web para el docente (Node.js + React) con sus dependencias, instrucciones de instalación y ejecución, simulador de pulsera y tests | ✅ |
-| [`BOM/`](BOM/) | Lista de materiales (`bom.csv`) | ✅ Componentes y cantidades · ⚠️ Faltan proveedor, código, precio y fecha de cotización |
+| [`BOM/`](BOM/) | Lista de materiales en planilla | ⚠️ **Por agregar** la planilla del equipo |
 | [`pruebas/`](pruebas/) | Protocolos de prueba (P1–P7), resultados de los tests del software, datos simulados de una sesión completa y planillas para las pruebas de hardware | ✅ P1–P2 · ⚠️ Faltan los resultados de P3–P7 (hardware) |
 | [`manuales/`](manuales/) | Manual de usuario y operación, y manual de ensamblaje, ambos con precauciones de seguridad | ✅ · ⚠️ El de ensamblaje necesita fotos y detalles del montaje mecánico |
 | [`media/`](media/) | Capturas de la app funcionando | ✅ Capturas · ⚠️ Faltan fotos y videos del prototipo |
@@ -65,7 +65,7 @@ Sistema operativo probado: Windows 11 (app y firmware). La app también se prob�
 ## Guía paso a paso para replicar el prototipo
 
 ### Paso 1. Conseguir los materiales
-Conseguir los componentes de [`BOM/bom.csv`](BOM/bom.csv): ESP32-S3, módulo MAX30102,
+Conseguir los componentes de la lista de materiales ([`BOM/`](BOM/)): ESP32-S3, módulo MAX30102,
 módulo CJMCU-6701, resistencias de 10 kΩ y 15 kΩ, electrodos 3M Red Dot 2228, protoboard y
 cables, fuente de poder de 5 V y una correa.
 

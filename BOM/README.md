@@ -1,15 +1,22 @@
 # Lista de materiales (BOM)
 
-Archivo: [`bom.csv`](bom.csv). Se abre con Excel o Google Sheets.
+⚠️ **Por agregar:** la planilla del equipo (`.xlsx` o `.csv`) en esta carpeta.
 
-Lista de materiales del **prototipo construido** (protoboard, fuente de laboratorio de 5 V,
-electrodos 3M Red Dot 2228). Los materiales del diseño final propuesto (electrodos de acero
-316L, batería LiPo, encapsulado de TPU) se describen en `../hardware/README.md`. **Los campos marcados
-`POR COMPLETAR` (proveedor, código de producto, precio unitario y fecha de cotización)
-deben llenarse con los datos reales de compra del equipo.**
+Según la pauta, la planilla debe tener por cada componente: **componente, cantidad,
+proveedor, código de producto, precio unitario y fecha de cotización**.
 
-Si prefieren entregar la BOM en Excel: abrir `bom.csv` en Excel, completar los datos y
-**Archivo → Guardar como → Libro de Excel (.xlsx)** en esta misma carpeta.
+Componentes del **prototipo construido**, como referencia para revisar que la planilla los
+incluya:
 
-Para la proyección a escala (sección 4.2 del informe), pueden agregar columnas con el
-precio por volumen (por ejemplo, 100 unidades).
+- ESP32-S3 (placa de desarrollo)
+- Sensor PPG MAX30102
+- Módulo EDA CJMCU-6701
+- Resistencias de 10 kΩ y 15 kΩ (divisor de voltaje de la EDA)
+- Electrodos 3M Red Dot 2228 (2 por medición, desechables)
+- Protoboard y cables de conexión
+- Fuente de poder de 5 V (equipo de laboratorio)
+- Correa o carcasa comercial
+- Cable USB de datos (para programar)
+
+Los materiales del diseño final propuesto (electrodos de acero 316L, batería LiPo,
+encapsulado de TPU) se describen en `../hardware/README.md`.

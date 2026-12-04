@@ -87,7 +87,7 @@ módulos en el encapsulado queda como trabajo futuro.
 
 ## Mecánica
 
-El prototipo funcional usa una correa o carcasa **comercial** (ver `../BOM/bom.csv`). El modelo
+El prototipo funcional usa una correa o carcasa **comercial** (ver la planilla en `../BOM/`). El modelo
 de Blender corresponde al **encapsulado conceptual** del producto final (Fig. 1 del informe):
 se incluye como diseño, no fue fabricado.
 
