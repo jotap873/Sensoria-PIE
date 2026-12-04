@@ -54,7 +54,7 @@ el historial.
 | Software: servidor | Express · cookie-parser · SQLite incluido en Node (`node:sqlite`) | 5.2 · 1.4 · — |
 | Software: interfaz | React · React Router · Vite | 19.3 · 7.18 · 8.4 |
 | Software: navegador | Chrome o Edge | Actual |
-| Modelado 3D | Blender | ⚠️ Completar versión |
+| Modelado 3D | Blender | 5.2.5 |
 | Esquema eléctrico | draw.io (diagrams.net) | Web |
 | Procesamiento previo (opcional) | Python 3 en Spyder (`software/herramientas/enviar_a_app.py`, sin librerías externas) | 3.x |
 
@@ -126,16 +126,18 @@ Ver el [manual de usuario](manuales/manual_usuario.md), que incluye las precauci
 
 ## Propiedad intelectual y contrapartes externas
 
-La propuesta se validó con especialistas del **Colegio América de Vilcún**. Ese colegio
-**no aportó código, diseños ni archivos** a este repositorio, y no hay archivos de acceso
-restringido.
-⚠️ **El equipo debe confirmar** si existe algún acuerdo de uso con el establecimiento y,
-si lo hay, describirlo aquí.
+La propuesta se validó con especialistas del **Colegio América de Vilcún**, que solo
+entregaron su opinión técnica sobre la necesidad y el diseño. **No existe un acuerdo de uso
+ni condiciones de propiedad intelectual** con el establecimiento: el colegio no aportó
+código, diseños, datos ni archivos a este repositorio. Todo el contenido es del equipo y
+**no hay archivos de acceso restringido**.
 
 ## Licencia
 
-⚠️ Por definir por el equipo. Por ejemplo: MIT para el software y el firmware, y
-CC BY 4.0 para la documentación y el hardware.
+Este repositorio **no tiene una licencia de uso**. Por defecto, los autores conservan todos
+los derechos sobre su contenido: se puede consultar y usar para replicar el prototipo con
+fines académicos, pero para redistribuirlo o usarlo con otros fines hay que pedir
+autorización al equipo.
 
 ## Uso de inteligencia artificial
 
