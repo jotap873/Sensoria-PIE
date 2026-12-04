@@ -19,7 +19,7 @@
 | `datos_simulados/sesion_simulada_*.csv` | Sesión completa de prueba de punta a punta con el simulador de pulsera (mediciones, baseline y alerta) | ✅ |
 | `datos_simulados/ejemplo_mediciones.csv` | Archivo de ejemplo para la importación CSV (25 min simulados) | ✅ |
 | `plantillas/` | Planillas para registrar las pruebas de hardware | ✅ |
-| `resultados/` (hardware) | Resultados de las pruebas de banco del informe (sección 2.5) | ⚠️ **Por agregar** |
+| `resultados/` (hardware) | Resultados de las pruebas de banco del informe (sección 2.5). P5: resultado preliminar en este README | ⚠️ **Por agregar** |
 
 ## Protocolos
 
@@ -70,7 +70,7 @@
   hacia la base en la recuperación.
 - **Registro:** `plantillas/registro_respuesta_eda.csv`.
 
-### P5. Calibración y calidad de señal ⚠️ por completar
+### P5. Calibración y calidad de señal 🟡 resultado preliminar
 
 - **Objetivo:** medir el tiempo de calibración y la calidad de señal según la posición del
   sensor y el brillo del LED.
@@ -80,6 +80,15 @@
   3. Repetir con el sensor en la yema del dedo y con distintos valores de `LED_BRILLO`.
 - **Criterio sugerido:** calidad ≥ 60 % y calibración en menos de 3 min.
 - **Registro:** `plantillas/registro_calibracion.csv`.
+- **Resultado preliminar (prueba del equipo, sensor en la muñeca con correa de reloj):**
+
+  | `LED_BRILLO` | Calidad de señal | Calibración |
+  |---|---|---|
+  | 150 (valor inicial) | ≈ 23 % | No terminaba: bajo el mínimo de 25 %, se descartaba y reiniciaba |
+  | 220 (valor final) | Mejoró | Terminó correctamente |
+
+  Por eso el firmware quedó con `LED_BRILLO = 220`. ⚠️ Falta registrar los valores exactos
+  (calidad y tiempo de calibración con 220) en `plantillas/registro_calibracion.csv`.
 
 ### P6. Conectividad WiFi ⚠️ por completar
 
