@@ -3,6 +3,12 @@
 Pulsera con un ESP32-S3, un sensor PPG (MAX30102) y un módulo de actividad electrodérmica
 (CJMCU-6701), ubicada en la cara ventral de la muñeca.
 
+**Prototipo construido:** circuito armado en **protoboard** con cables de conexión,
+alimentado con una **fuente de poder de 5 V** de laboratorio. La EDA se mide con
+**electrodos 3M Red Dot 2228** y el conjunto se fija a la muñeca con una correa o carcasa
+**comercial**. El modelo 3D de Blender es el **diseño conceptual** del encapsulado final
+propuesto en el informe.
+
 ## Contenido
 
 | Carpeta / archivo | Qué es | Estado |
@@ -10,8 +16,8 @@ Pulsera con un ESP32-S3, un sensor PPG (MAX30102) y un módulo de actividad elec
 | `esquematico/esquema_conexion.png` | Esquema de conexión (Fig. 2 del informe) | ✅ |
 | `esquematico/conexiones.csv` | Tabla pin a pin, verificada contra el firmware | ✅ |
 | `esquematico/` (formato nativo) | Archivo editable del esquema (KiCad, Fritzing, draw.io u otro) | ⚠️ **Por agregar** |
-| `pcb/` | Diseño de PCB y archivos de fabricación (Gerber, drill) | ⚠️ **No aplica o por agregar** (ver abajo) |
-| `mecanica/render_pulsera_3d.png` | Render del encapsulado (Fig. 1 del informe) | ✅ |
+| PCB | Diseño de PCB y archivos de fabricación (Gerber, drill) | **No aplica**: el prototipo se armó en protoboard (ver abajo) |
+| `mecanica/render_pulsera_3d.png` | Render del encapsulado conceptual (Fig. 1 del informe) | ✅ |
 | `mecanica/` (formato nativo) | Archivo de Blender (`.blend`) del encapsulado y la correa | ⚠️ **Por agregar** |
 | `mecanica/` (formato neutro) | `.stl` y/o `.step` de cada pieza | ⚠️ **Por agregar** |
 | `mecanica/planos_ensamblaje` | Planos o vistas explotadas con medidas | ⚠️ **Por agregar** |
@@ -19,7 +25,7 @@ Pulsera con un ESP32-S3, un sensor PPG (MAX30102) y un módulo de actividad elec
 ## Diagrama de bloques
 
 ```
-            ┌──────────── Fuente 5 V (batería) ────────────┐
+            ┌──────────── Fuente de poder 5 V ─────────────┐
             │                                               │
             ▼ 5V                                            ▼ 5V
    ┌─────────────────┐   I2C (GPIO1 SDA, GPIO2 SCL)   ┌──────────────┐
@@ -27,7 +33,7 @@ Pulsera con un ESP32-S3, un sensor PPG (MAX30102) y un módulo de actividad elec
    │  (WiFi 2.4 GHz) │   3V3 ─────────────────────────►│  (3.3 V)     │  100 muestras/s
    │                 │                                 └──────────────┘
    │  GPIO5 (ADC1) ◄─┼── divisor 10k/15k ◄── OUT ┌──────────────┐
-   │                 │                            │  CJMCU-6701  │◄── 2 electrodos 316L
+   │                 │                            │  CJMCU-6701  │◄── 2 electrodos 3M 2228
    └─────────────────┘                            │   (EDA, 5 V) │    (muñeca ventral)
             │ WiFi TCP → computador con la app    └──────────────┘
 ```
@@ -49,7 +55,16 @@ Ver [`esquematico/conexiones.csv`](esquematico/conexiones.csv). Resumen:
 > que diga el firmware (GPIO5) o cambiar `EDA_PIN` para que coincida con el cableado real.
 > En el ESP32-S3, los GPIO 1 a 10 son ADC1 y funcionan con el WiFi encendido.
 
-## Especificaciones de diseño (del informe)
+## Prototipo construido vs. diseño propuesto
+
+| Aspecto | Prototipo construido (este repositorio) | Diseño propuesto en el informe |
+|---|---|---|
+| Circuito | Protoboard con cables de conexión | Electrónica integrada en el encapsulado |
+| Alimentación | Fuente de poder de laboratorio de 5 V | Batería LiPo recargable, autonomía de 6 h o más |
+| Electrodos EDA | 3M Red Dot 2228 (adhesivos, con gel, desechables) | Electrodos secos de acero inoxidable 316L, reutilizables |
+| Sujeción | Correa o carcasa comercial | Encapsulado en TPU o silicona médica (modelo de Blender) |
+
+## Especificaciones del diseño propuesto (del informe)
 
 - **Ubicación:** cara ventral de la muñeca, para circunferencias pediátricas de 3 a 4 cm de diámetro.
 - **Masa objetivo:** 50 g. **Autonomía objetivo:** al menos 6 horas lectivas.
@@ -62,14 +77,21 @@ Ver [`esquematico/conexiones.csv`](esquematico/conexiones.csv). Resumen:
 - **Estética:** de reloj o pulsera infantil, para que la pueda usar todo el curso y no se note
   quién es estudiante PIE.
 
-## PCB
+## PCB: no aplica
 
-Si el prototipo se armó en protoboard o con cables soldados (sin PCB fabricada), indíquenlo
-aquí y borren la carpeta `pcb/`. Si diseñaron una PCB, agreguen en `pcb/` el proyecto en
-formato nativo (por ejemplo `.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) y una carpeta
-`pcb/fabricacion/` con los Gerber y el archivo de taladros (drill).
+El prototipo se armó en **protoboard**, así que no hay diseño de PCB ni archivos de
+fabricación (Gerber, drill). Para replicarlo basta con la
+[tabla de conexiones](esquematico/conexiones.csv) y el
+[manual de ensamblaje](../manuales/manual_ensamblaje.md). Diseñar una PCB que integre los
+módulos en el encapsulado queda como trabajo futuro.
 
-## Mecánica: cómo exportar desde Blender
+## Mecánica
+
+El prototipo funcional usa una correa o carcasa **comercial** (ver `../BOM/bom.csv`). El modelo
+de Blender corresponde al **encapsulado conceptual** del producto final (Fig. 1 del informe):
+se incluye como diseño, no fue fabricado.
+
+### Cómo exportar desde Blender
 
 1. Abrir el `.blend` y seleccionar la pieza (encapsulado, tapa, correa).
 2. **Archivo → Exportar → STL (.stl)**, con "Solo selección" marcado. Guardar en `mecanica/stl/`.

@@ -7,8 +7,9 @@
   (`P01`, `P02`, …): **sin nombres, RUT, fecha de nacimiento, curso ni diagnóstico**.
   La tabla que relaciona códigos con personas no se sube al repositorio.
 - No subir la base de datos de la app (`software/server/data/sensoria.db`).
-- Las mediciones con estudiantes requieren el consentimiento informado de los apoderados y
-  la autorización del establecimiento.
+- El prototipo actual (fuente de laboratorio, protoboard) **solo se prueba con integrantes
+  adultos del equipo**, en laboratorio. Las mediciones con estudiantes requerirían la versión con
+  batería, el consentimiento informado de los apoderados y la autorización del establecimiento.
 
 ## Contenido
 
@@ -89,8 +90,10 @@
   3. Probar a 2, 5 y 10 m del router.
 - **Criterio sugerido:** aparece en menos de 30 s y reconecta sin intervención.
 
-### P7. Autonomía ⚠️ por completar
+### P7. Autonomía: no aplica al prototipo actual
 
+El prototipo se alimenta con una fuente de laboratorio, así que no tiene autonomía que medir.
+Para la versión con batería propuesta en el informe:
 - **Procedimiento:** batería cargada, pulsera enviando datos de forma continua. Registrar la
   hora de inicio y la hora en que la app deja de recibir datos.
 - **Criterio de diseño:** al menos 6 horas.

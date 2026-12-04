@@ -6,6 +6,10 @@ estudiantes neurodivergentes (TEA, trastorno del procesamiento sensorial) en aul
 Programa de Integración Escolar (PIE). Una aplicación web avisa al docente, de forma
 silenciosa y no estigmatizante, antes de que ocurra una crisis (meltdown o shutdown).
 
+**Prototipo construido:** circuito en protoboard, alimentado con una fuente de laboratorio de 5 V,
+con electrodos 3M Red Dot 2228 y una correa comercial. El encapsulado modelado en Blender y la
+versión con batería y electrodos secos de acero 316L son el diseño final propuesto en el informe.
+
 **Cómo funciona.** La pulsera (ESP32-S3) se calibra al inicio con una línea base individual
 del estudiante en reposo. Luego mide la frecuencia cardíaca, la variabilidad cardíaca (RMSSD)
 y la EDA, y clasifica la activación en un semáforo: **verde** (calma), **amarillo**
@@ -25,7 +29,7 @@ el historial.
 
 | Carpeta | Contenido | Estado |
 |---|---|---|
-| [`hardware/`](hardware/) | Esquema de conexión (imagen), tabla de conexiones pin a pin, diagrama de bloques, especificaciones de diseño y render del modelo 3D | ✅ Esquema y conexiones · ⚠️ Faltan los archivos nativos (esquema editable, `.blend`), STL/STEP y planos de ensamblaje. PCB: indicar si aplica |
+| [`hardware/`](hardware/) | Esquema de conexión (imagen), tabla de conexiones pin a pin, diagrama de bloques, prototipo vs. diseño propuesto y render del modelo 3D | ✅ Esquema y conexiones · **PCB: no aplica** (protoboard) · ⚠️ Faltan el esquema editable, el `.blend`, los STL/STEP y los planos del encapsulado conceptual |
 | [`firmware/`](firmware/) | Código del ESP32-S3 (`sketch_PPG_v2`): procesamiento PPG/EDA, calibración, semáforo y envío por WiFi. Instrucciones de compilación, carga y configuración | ✅ |
 | [`software/`](software/) | Aplicación web para el docente (Node.js + React) con sus dependencias, instrucciones de instalación y ejecución, simulador de pulsera y tests | ✅ |
 | [`BOM/`](BOM/) | Lista de materiales (`bom.csv`) | ✅ Componentes y cantidades · ⚠️ Faltan proveedor, código, precio y fecha de cotización |
@@ -61,9 +65,9 @@ Sistema operativo probado: Windows 11 (app y firmware). La app también se prob�
 ## Guía paso a paso para replicar el prototipo
 
 ### Paso 1. Conseguir los materiales
-Comprar los componentes de [`BOM/bom.csv`](BOM/bom.csv): ESP32-S3, módulo MAX30102,
-módulo CJMCU-6701, resistencias de 10 kΩ y 15 kΩ, electrodos de acero 316L,
-alimentación de 5 V, carcasa y correa.
+Conseguir los componentes de [`BOM/bom.csv`](BOM/bom.csv): ESP32-S3, módulo MAX30102,
+módulo CJMCU-6701, resistencias de 10 kΩ y 15 kΩ, electrodos 3M Red Dot 2228, protoboard y
+cables, fuente de poder de 5 V y una correa.
 
 ### Paso 2. Armar el hardware
 Seguir el [manual de ensamblaje](manuales/manual_ensamblaje.md) y la
@@ -71,7 +75,7 @@ Seguir el [manual de ensamblaje](manuales/manual_ensamblaje.md) y la
 - **MAX30102:** SDA → GPIO1 y SCL → GPIO2, alimentado a 3V3.
 - **CJMCU-6701:** alimentado a 5 V; su salida pasa por un divisor 10 kΩ / 15 kΩ hacia el GPIO5.
 
-Imprimir la carcasa con los archivos de [`hardware/mecanica/`](hardware/mecanica/).
+Todo se arma en una protoboard: no hace falta soldar ni fabricar una PCB.
 
 ### Paso 3. Instalar y encender la app
 En el computador del docente (detalle en [`software/README.md`](software/README.md)):
@@ -96,7 +100,12 @@ Detalle en [`firmware/README.md`](firmware/README.md):
 ### Paso 5. Usar el sistema
 1. Abrir **http://localhost:5173** (usuario `docente`, contraseña `demo1234`).
 2. Entrar a un estudiante → **Pulsera** → **Conectar pulsera WiFi** → **Asignar**.
-3. Poner la pulsera en la muñeca y esperar la calibración (unos 2 min en reposo).
+3. Pegar los electrodos, ajustar la pulsera en la muñeca y esperar la calibración (unos 2 min
+   en reposo).
+
+> ⚠️ El prototipo usa una fuente conectada a la red eléctrica: **solo para pruebas de
+> laboratorio con adultos del equipo**, no para usar con estudiantes. Ver las precauciones del
+> [manual de usuario](manuales/manual_usuario.md).
 4. Desde ahí la app muestra el semáforo, los valores en vivo, los gráficos y las alertas.
 
 Ver el [manual de usuario](manuales/manual_usuario.md), que incluye las precauciones de seguridad.

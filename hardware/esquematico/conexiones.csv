@@ -4,12 +4,12 @@ MAX30102 (PPG),GND,ESP32-S3,GND,Tierra,
 MAX30102 (PPG),SDA,ESP32-S3,GPIO1,I2C datos,SDA_PIN 1 en el firmware
 MAX30102 (PPG),SCL,ESP32-S3,GPIO2,I2C reloj,SCL_PIN 2 en el firmware
 MAX30102 (PPG),INT,ESP32-S3,GPIO3,Interrupcion,Conectada en el esquema; el firmware actual no la usa (lee el FIFO por I2C)
-CJMCU-6701 (EDA),VCC,Fuente 5 V,+5 V,Alimentacion 5 V,
-CJMCU-6701 (EDA),GND,Fuente 5 V,GND,Tierra,Tierra comun con el ESP32
+CJMCU-6701 (EDA),VCC,Fuente de poder 5 V,+5 V,Alimentacion 5 V,
+CJMCU-6701 (EDA),GND,Fuente de poder 5 V,GND,Tierra,Tierra comun con el ESP32
 CJMCU-6701 (EDA),OUT,Resistencia R1 10 kOhm,terminal 1,Salida analogica EDA,
 Resistencia R1 10 kOhm,terminal 2,ESP32-S3,GPIO5 (ADC1),Entrada analogica EDA,Nodo del divisor; EDA_PIN 5 en el firmware (el esquema del informe dice P4: verificar)
 Resistencia R2 15 kOhm,terminal 1,ESP32-S3,GPIO5 (ADC1),Divisor de voltaje,R2 va del nodo a tierra
 Resistencia R2 15 kOhm,terminal 2,ESP32-S3,GND,Tierra,Divisor 10k/15k: reduce 5 V a 3 V para el ADC (EDA_DIVISOR = 1.6667)
-Fuente 5 V,+5 V,ESP32-S3,5V,Alimentacion,
-Fuente 5 V,GND,ESP32-S3,GND,Tierra,
-CJMCU-6701 (EDA),Electrodos,Electrodos 316L,2 electrodos,Contacto con la piel,Cara ventral de la muñeca; >= 1 cm2 cada uno; separados 15 mm
+Fuente de poder 5 V,+5 V,ESP32-S3,5V,Alimentacion,Fuente de laboratorio; montaje en protoboard
+Fuente de poder 5 V,GND,ESP32-S3,GND,Tierra,
+CJMCU-6701 (EDA),Electrodos,Electrodos 3M Red Dot 2228,2 electrodos,Contacto con la piel,Cara ventral de la muneca (diseno final propuesto: electrodos secos 316L separados 15 mm)

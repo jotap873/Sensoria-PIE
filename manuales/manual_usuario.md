@@ -13,21 +13,26 @@ Para docentes y educadores diferenciales. Las imágenes están en `../media/capt
   estudiante y la autorización del establecimiento.
 
 **Seguridad eléctrica**
-- Mientras una persona usa la pulsera, debe funcionar **solo con batería**. **No la
-  conecten al computador por USB ni a un cargador de pared mientras está puesta.** La
-  conexión a la red eléctrica rompe el aislamiento del usuario.
-- **No cargar la batería con la pulsera puesta.** Cargarla siempre sin uso y sin dejarla
-  desatendida.
-- No usar si la carcasa está rota, hinchada, caliente o con cables expuestos. Las baterías
-  LiPo dañadas pueden incendiarse.
-- No mojar. No usar durante actividades con agua.
+- El prototipo actual se alimenta con una **fuente de poder de laboratorio de 5 V** y está
+  armado en protoboard. **No es apto para usarlo con estudiantes en la sala de clases.**
+  Úsenlo solo en pruebas de laboratorio con integrantes adultos del equipo, supervisadas y
+  por poco tiempo.
+- Una fuente conectada a la red eléctrica (y un computador enchufado por USB) **no aísla a la
+  persona** de la red. Usen una fuente en buen estado, con conexión a tierra, y **nunca toquen
+  los electrodos ni el circuito con las manos mojadas**. Desconecten todo ante cualquier olor,
+  calor o chispa.
+- Para usarlo con estudiantes se necesita la versión con **batería** propuesta en el informe
+  (sin conexión a la red mientras se usa), cumpliendo IEC 60601-1 y 60601-1-11.
+- No mojar el circuito. No usar durante actividades con agua.
 
 **Piel y comodidad**
 - Revisar la piel bajo los electrodos al inicio y al final de cada uso. Si hay
-  **enrojecimiento, picazón o molestia, retirar la pulsera** y no volver a usarla en ese
-  estudiante hasta consultar.
+  **enrojecimiento, picazón o molestia, retirar la pulsera** y no volver a usarla en esa
+  persona hasta consultar.
+- Los electrodos **3M Red Dot 2228** son **desechables y de un solo uso**: usar un par nuevo en
+  cada medición. No usarlos sobre piel lastimada ni en personas con alergia al adhesivo o al gel.
 - Ajustar firme pero sin apretar: debe caber un dedo bajo la correa.
-- Limpiar los electrodos y la correa con un paño con alcohol isopropílico al 70 % entre usos.
+- Limpiar el sensor y la correa con un paño con alcohol isopropílico al 70 % entre usos.
 - Respetar si el estudiante no quiere usarla (hipersensibilidad táctil).
 
 **Privacidad**
@@ -57,8 +62,10 @@ La instalación inicial está en `../software/README.md`.
 
 ## 3. Poner y conectar la pulsera
 
-1. Encender la pulsera. Debe estar conectada a la misma red WiFi que el computador.
-2. Ponerla en la cara interna de la muñeca, con el sensor y los electrodos tocando la piel.
+1. Encender la fuente de poder de 5 V. La pulsera se conecta sola a la red WiFi, que debe
+   ser la misma del computador.
+2. Pegar dos electrodos 3M Red Dot nuevos en la cara interna de la muñeca y conectarlos al
+   módulo de EDA. Ajustar la correa con el sensor PPG tocando la piel.
 3. En la app, entrar a la ficha del estudiante → tarjeta **Pulsera** →
    **Conectar pulsera WiFi**.
 4. La pulsera aparece como "Pulsera en 192.168.x.x". Presionar **Asignar a [nombre]**.
@@ -84,7 +91,7 @@ latidos válidos.
 | ■ **Intervenir** (rojo) | Activación intensa y sostenida: posible crisis inminente | Intervenir según su plan individual (rincón de calma, salida acompañada, reducir estímulos) |
 | ◐ **Calibrando** | La pulsera está midiendo la línea base | Esperar con el estudiante tranquilo |
 | ◌ **Sin lectura estable** | Hay conexión, pero no un pulso confiable | Ajustar la pulsera |
-| ○ **Sin pulsera** | Sin pulsera o sin datos recientes | Revisar la batería y la conexión |
+| ○ **Sin pulsera** | Sin pulsera o sin datos recientes | Revisar la alimentación y la conexión |
 
 ## 6. Avisos de alerta
 

@@ -4,9 +4,9 @@ item,componente,descripcion,cantidad,proveedor,codigo_producto,precio_unitario_c
 3,Modulo EDA CJMCU-6701,Modulo de respuesta galvanica de la piel (GSR) con salida analogica,1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Resistencia de retroalimentacion ajustada para mayor ganancia (ver informe)
 4,Resistencia 10 kOhm,Resistencia 1/4 W para divisor de voltaje de la EDA,1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,R1 del divisor
 5,Resistencia 15 kOhm,Resistencia 1/4 W para divisor de voltaje de la EDA,1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,R2 del divisor
-6,Electrodos EDA,Electrodos secos planos de acero inoxidable quirurgico 316L (>= 1 cm2),2,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Separados 15 mm en la cara ventral de la muneca
-7,Alimentacion 5 V,Bateria LiPo 3.7 V con modulo cargador y elevador a 5 V (o fuente equivalente),1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Objetivo: >= 6 horas de uso. Indicar capacidad (mAh)
-8,Encapsulado,Carcasa impresa en 3D (TPU flexible o equivalente),1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Modelo en hardware/mecanica
-9,Correa,Correa elastica de silicona de grado medico o TPU,1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Sin velcro ni textiles abrasivos
-10,Cables y conectores,Cable para conexiones y soldadura,1 lote,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,
-11,Cable USB de datos,Para programar el ESP32 (no va en la pulsera),1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Herramienta; debe ser de datos y no solo de carga
+6,Electrodos 3M Red Dot,Electrodo de monitoreo multiuso adhesivo con gel (desechable),2 por medicion,POR COMPLETAR,2228,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Un par nuevo en cada uso; diseno final propuesto: electrodos secos de acero 316L
+7,Protoboard,Placa de pruebas sin soldadura,1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Montaje del prototipo
+8,Cables de conexion,Cables jumper macho-macho / macho-hembra,1 lote,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Incluye los cables hacia los electrodos (confirmar tipo de conector)
+9,Fuente de poder 5 V,Fuente de poder de laboratorio regulada (salida 5 V),1,Equipo de laboratorio,N/A,N/A,N/A,N/A,No se compro; diseno final propuesto: bateria LiPo recargable (>= 6 h)
+10,Correa o carcasa comercial,Sujecion de la pulsera a la muneca,1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Completar que se uso; el encapsulado disenado en Blender no se fabrico
+11,Cable USB de datos,Para programar el ESP32 (no va en la pulsera),1,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,POR COMPLETAR,Debe ser de datos y no solo de carga

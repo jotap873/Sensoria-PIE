@@ -2,7 +2,9 @@
 
 Archivo: [`bom.csv`](bom.csv). Se abre con Excel o Google Sheets.
 
-Los componentes y cantidades salen del informe y del firmware. **Los campos marcados
+Lista de materiales del **prototipo construido** (protoboard, fuente de laboratorio de 5 V,
+electrodos 3M Red Dot 2228). Los materiales del diseño final propuesto (electrodos de acero
+316L, batería LiPo, encapsulado de TPU) se describen en `../hardware/README.md`. **Los campos marcados
 `POR COMPLETAR` (proveedor, código de producto, precio unitario y fecha de cotización)
 deben llenarse con los datos reales de compra del equipo.**
 
